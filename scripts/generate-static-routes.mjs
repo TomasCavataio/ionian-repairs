@@ -3,7 +3,7 @@ import { resolve } from 'node:path'
 
 const dist = resolve('dist')
 const entry = resolve(dist, 'index.html')
-const routes = ['el', 'privacy', 'el/privacy']
+const routes = ['en', 'privacy', 'en/privacy']
 
 await Promise.all(routes.map(async (route) => {
   const directory = resolve(dist, route)

@@ -289,12 +289,12 @@ export type SiteContent = Widen<typeof el>
 
 export function localeFromPath(pathname: string): Locale {
   const localizedPathname = stripBasePath(pathname)
-  return localizedPathname === '/el' || localizedPathname.startsWith('/el/') ? 'el' : 'en'
+  return localizedPathname === '/en' || localizedPathname.startsWith('/en/') ? 'en' : 'el'
 }
 
 export function localizedPath(locale: Locale, privacy = false) {
   const route = locale === 'el'
-    ? (privacy ? '/el/privacy' : '/el')
-    : (privacy ? '/privacy' : '/')
+    ? (privacy ? '/privacy' : '/')
+    : (privacy ? '/en/privacy' : '/en')
   return withBasePath(route)
 }
