@@ -13,8 +13,8 @@ for (const retiredService of ['Ηλεκτρολογικές εργασίες', '
   if (source.includes(retiredService)) throw new Error(`Retired service still present: ${retiredService}`)
 }
 
-if (!source.includes("localizedPathname === '/el'") || !source.includes('withBasePath(route)')) {
-  throw new Error('English is expected to be the default locale at the root path.')
+if (!source.includes("localizedPathname === '/en'") || !source.includes('withBasePath(route)')) {
+  throw new Error('Greek is expected to be the default locale at the root path.')
 }
 
 const app = readFileSync(new URL('../src/App.tsx', import.meta.url), 'utf8')
